@@ -1,0 +1,6 @@
+COVID-RUN Game
+COVID-Run Game is a desktop game based on the Temple Run game style. It is a one-player game (self-running). The game is divided into multiple levels. Each level will be locked until you pass the one before. According to what we disused in the last meeting, it will be a 2D game (it can change if to 2.5D or 3D if it is hard to run the game in 2D), which has the main character.
+
+The game will start with an introduction screen that shows the player the context (for example, it will explain the COVID virus and how to survive). It is a life counter game. Level 1 will be a doctor running from home to the hospital to save lives. To the road to the hospital, the doctor will be followed by the virus (the bad guy) that will try to catch him. The doctor will have to avoid also other things that can reduce his/her speed, the doctor will also find some superpower like masks, alcohol, an antibacterial that will help him run fast. The doctor can collect vaccine that can give him life.
+
+N.B: We are looking forward to more ideas. You are free to add, change to make the game more interesting. 
